@@ -1,0 +1,19 @@
+{
+  "name": "package-skill",
+  "description": "Package a local Claude Code skill from ~/.claude/skills/ into a publishable GitHub plugin repo. Use when user wants to publish, share, package, or wrap a local skill for others to install.",
+  "version": "1.0.0",
+  "author": {
+    "name": "weiting",
+    "url": "https://github.com/weitingco"
+  },
+  "homepage": "https://github.com/weitingco/package-skill",
+  "repository": "https://github.com/weitingco/package-skill",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "plugin",
+    "packaging",
+    "publish",
+    "github"
+  ]
+}
